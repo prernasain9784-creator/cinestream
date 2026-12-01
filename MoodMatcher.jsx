@@ -5,7 +5,7 @@ import { Sparkles } from "lucide-react";
 import {
   getMoodSuggestion,
   searchMovieTitle
-} from "../services/api";
+} from "./api";
 
 export default function MoodMatcher({ onMovieFound }) {
 

@@ -1,6 +1,6 @@
 import { Heart } from "lucide-react";
 
-import MovieGrid from "../components/MovieGrid";
+import MovieGrid from "./MovieGrid";
 
 export default function Favorites({
   favorites,

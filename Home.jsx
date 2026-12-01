@@ -10,14 +10,14 @@ import {
   Clapperboard
 } from "lucide-react";
 
-import MovieGrid from "../components/MovieGrid";
+import MovieGrid from "./MovieGrid";
 
-import MoodMatcher from "../components/MoodMatcher";
+import MoodMatcher from "./MoodMatcher";
 
 import {
   getPopularMovies,
   searchMovies
-} from "../services/api";
+} from "./api";
 
 export default function Home({
   favorites,

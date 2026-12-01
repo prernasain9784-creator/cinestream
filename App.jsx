@@ -12,8 +12,8 @@ import {
   Heart
 } from "lucide-react";
 
-import Home from "./pages/Home";
-import Favorites from "./pages/Favorites";
+import Home from "./Home";
+import Favorites from "./Favorites";
 
 export default function App() {
 
